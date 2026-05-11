@@ -7,5 +7,6 @@
 </head>
 <body>
     <?php echo "Hello, World!"; ?>
+    <a href="#">Link</a>
 </body>
 </html>
